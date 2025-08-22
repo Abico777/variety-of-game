@@ -1,0 +1,29 @@
+h2 {
+    color: chocolate;
+    font-style: italic;
+}
+button {
+    border: none;
+    padding: 0.5rem;
+    font-size: 1.2em;
+    font-style: italic;
+    font-family: sans-serif;
+    color: wheat;
+    margin: 4px;
+    border-radius: 4px;
+    background-color:chocolate;
+    cursor: pointer;
+}
+button:hover {
+    color: chocolate;
+    background-color: wheat;
+}
+.container {
+    display: flex;
+    justify-content: space-around;
+}
+.right-side {
+    display: grid;
+    justify-content: center;
+    align-items: center;
+}
